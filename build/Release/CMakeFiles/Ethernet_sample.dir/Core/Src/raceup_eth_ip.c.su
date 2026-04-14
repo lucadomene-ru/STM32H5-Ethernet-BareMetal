@@ -1,0 +1,5 @@
+/home/lucadomene/Documents/RaceUP/Software/Ethernet_sample/Core/Src/raceup_eth_ip.c:16:6:raceup_eth_ip_init	0	static
+/home/lucadomene/Documents/RaceUP/Software/Ethernet_sample/Core/Src/raceup_eth_ip.c:21:6:raceup_eth_ip_set_udp_callback	0	static
+/home/lucadomene/Documents/RaceUP/Software/Ethernet_sample/Core/Src/raceup_eth_ip.c:23:10:raceup_eth_ip_checksum	12	static
+/home/lucadomene/Documents/RaceUP/Software/Ethernet_sample/Core/Src/raceup_eth_ip.c:118:6:raceup_eth_ip_process_eth_payload	80	static
+/home/lucadomene/Documents/RaceUP/Software/Ethernet_sample/Core/Src/raceup_eth_ip.c:123:19:raceup_eth_ip_send_udp	64	static

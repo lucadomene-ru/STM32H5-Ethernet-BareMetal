@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/lucadomene/Documents/RaceUP/Software/Ethernet_sample/build/Release/cmake_install.cmake",
+		"/home/lucadomene/Documents/RaceUP/Software/Ethernet_sample/build/Release/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

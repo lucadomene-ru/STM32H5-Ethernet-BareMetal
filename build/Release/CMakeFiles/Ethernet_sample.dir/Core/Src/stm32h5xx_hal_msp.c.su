@@ -1,0 +1,5 @@
+/home/lucadomene/Documents/RaceUP/Software/Ethernet_sample/Core/Src/stm32h5xx_hal_msp.c:62:6:HAL_MspInit	0	static
+/home/lucadomene/Documents/RaceUP/Software/Ethernet_sample/Core/Src/stm32h5xx_hal_msp.c:82:6:HAL_ETH_MspInit	72	static
+/home/lucadomene/Documents/RaceUP/Software/Ethernet_sample/Core/Src/stm32h5xx_hal_msp.c:155:6:HAL_ETH_MspDeInit	8	static
+/home/lucadomene/Documents/RaceUP/Software/Ethernet_sample/Core/Src/stm32h5xx_hal_msp.c:201:6:HAL_UART_MspInit	304	static
+/home/lucadomene/Documents/RaceUP/Software/Ethernet_sample/Core/Src/stm32h5xx_hal_msp.c:249:6:HAL_UART_MspDeInit	0	static
